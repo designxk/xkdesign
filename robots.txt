@@ -1,0 +1,13 @@
+# robots.txt for https://www.designxk.com/
+# 生成日期：2026-12-07
+
+# 允许所有搜索引擎爬虫抓取全站
+User-agent: *
+Allow: /
+
+# 百度爬虫
+User-agent: Baiduspider
+Allow: /
+
+# 网站地图地址
+Sitemap: https://www.designxk.com/sitemap.xml
