@@ -18,7 +18,7 @@ header_pages:
   - contact.md
 
 # SEO
-google_analytics: G-XXXXXXXXXX  # 填你的GA4 ID
+google_analytics: G-4GFXZ578ZQ  # 填你的GA4 ID
 
 # 主题
 theme: jekyll-theme-minimal
