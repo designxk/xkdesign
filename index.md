@@ -3,6 +3,22 @@ layout: default
 title: Home
 permalink: /
 ---
+<style>
+/* 隐藏底部维护者+主题提供信息 */
+.site-footer, .footer, footer, .powered-by, .hosted-on {
+  display: none !important;
+}
+/* 隐藏左侧“在 GitHub 上查看项目” */
+.sidebar, .github-link, .header-col-2, .view-on-github {
+  display: none !important;
+}
+/* 让主内容占满，更美观 */
+.wrapper, .page-content, .home {
+  max-width: 100% !important;
+  margin: 0 !important;
+  padding: 20px !important;
+}
+</style>
 
 # Mini Vending Machines & Smart Lockers — OEM/ODM from Changsha
 
