@@ -62,6 +62,6 @@ Fill out the form below and we'll get back to you within 24 hours.
 
 **Or contact us directly:**
 
-📧 Email: your@email.com  
-💬 WhatsApp: +86-XXX-XXXX-XXXX  
+📧 Email: zhujunmeiez@email.com  
+💬 WhatsApp: +86-185-7008-1859
 📍 Address: Changsha, Hunan, China
