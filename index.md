@@ -18,6 +18,13 @@ permalink: /
   margin: 0 !important;
   padding: 20px !important;
 }
+
+/* 精准隐藏左侧边栏/头部 */
+.sidebar, .header-col-1, .view-on-github, .github-link, 
+.site-header .wrapper > div:first-child { display: none !important; }
+/* 主内容占满 */
+.wrapper, .page-content { max-width: 100% !important; margin: 0 !important; padding: 20px !important; }
+
 </style>
 
 # Mini Vending Machines & Smart Lockers — OEM/ODM from Changsha
