@@ -9,7 +9,7 @@ permalink: /contact/
 Fill out the form below and we'll get back to you within 24 hours.
 
 <form action="https://api.web3forms.com/submit" method="POST">
-    <input type="hidden" name="access_key" value="你的Web3Forms密钥">
+    <input type="hidden" name="access_key" value="f614614d-a8ec-4e25-be07-5e022842afa2">
     <input type="hidden" name="subject" value="New Inquiry from Yunshang Smart Tech">
     <input type="hidden" name="from_name" value="Yunshang Website">
     
