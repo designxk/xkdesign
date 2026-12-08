@@ -1,35 +1,35 @@
 ---
-layout: default
-title: Home
-permalink: /
+layout: home
+title: Yunshang Smart Tech
 ---
+
 <style>
-/* 隐藏底部维护者+主题提供信息 */
-.site-footer, .footer, footer, .powered-by, .hosted-on {
-  display: none !important;
-}
-/* 隐藏左侧“在 GitHub 上查看项目” */
-.sidebar, .github-link, .header-col-2, .view-on-github {
-  display: none !important;
-}
-/* 让主内容占满，更美观 */
-.wrapper, .page-content, .home {
-  max-width: 100% !important;
-  margin: 0 !important;
-  padding: 20px !important;
-}
-
-/* 精准隐藏左侧边栏/头部 */
-.sidebar, .header-col-1, .view-on-github, .github-link, 
-.site-header .wrapper > div:first-child { display: none !important; }
-/* 主内容占满 */
-.wrapper, .page-content { max-width: 100% !important; margin: 0 !important; padding: 20px !important; }
-
+  /* 终极隐藏左侧边栏/头部（强制生效） */
+  .sidebar, .header-col-1, .view-on-github, .github-link, 
+  .site-header .wrapper > div:first-child, 
+  .site-header .wrapper > section:first-child,
+  .home-section:first-child, .left-column {
+    display: none !important;
+  }
+  /* 针对包含“View the Project on GitHub”的整个左侧块兜底 */
+  body > div > div:first-child, 
+  .wrapper > div:first-child {
+    display: none !important;
+  }
+  /* 让右侧主内容完美占满全宽 */
+  .wrapper, .page-content, .home, main {
+    max-width: 1200px !important;
+    margin: 0 auto !important;
+    padding: 20px !important;
+    display: block !important;
+    float: none !important;
+    width: 100% !important;
+  }
 </style>
 
-# Mini Vending Machines & Smart Lockers — OEM/ODM from Changsha
+## Mini Vending Machines & Smart Lockers — OEM/ODM from Changsha
 
-We build **compact, IoT-enabled vending machines and smart cabinets** for small businesses worldwide.  
+We build compact, IoT-enabled vending machines and smart cabinets for small businesses worldwide. 
 Low MOQ. Fast sample. In-house structural engineering + firmware.
 
 ## Featured Products
