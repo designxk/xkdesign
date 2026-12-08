@@ -1,27 +1,8 @@
 title: Yunshang Smart Tech
-description: Mini vending machines & smart lockers, OEM/ODM from Changsha
+description: Mini vending machines & smart lockers, OEM/ODM from Changsha. Low MOQ, fast sample, in-house engineering.
 url: "https://www.designxk.com"
 baseurl: ""
-lang: en
-timezone: Asia/Shanghai
-
-# 导航菜单
-header_pages:
-  - index.md
-  - products/mini-vending.md
-  - products/smart-locker.md
-  - products/custom-cabinet.md
-  - oem.md
-  - cases.md
-  - faq.md
-  - about.md
-  - contact.md
-
-# SEO
-google_analytics: G-4GFXZ578ZQ  # 填你的GA4 ID
-
-# 主题
-theme: jekyll-theme-minimal
-
-head_extra: '<link rel="stylesheet" href="/css/style.css">'
-# 或者如果主题支持直接配 css，写：stylesheet: /css/style.css
+github_username: 
+show_downloads: false
+theme: jekyll-theme-minima
+head_extra: '<link rel="stylesheet" href="/assets/css/custom.css">'
