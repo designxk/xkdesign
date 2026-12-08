@@ -1,7 +1,6 @@
 ---
 layout: default
-title: About
-permalink: /about/
+title: About - Yunshang Smart Tech
 ---
 
 # About Yunshang Smart Tech
@@ -16,15 +15,13 @@ We worked at major vending machine manufacturers before going independent. We kn
 
 ## Our Edge
 
-- **Engineering-first**: We design the structure, write the firmware, and assemble the prototype ourselves
-- **Local supply chain**: Sheet metal, springs, motors, PCBs — all sourced within Changsha/Ningxiang industrial zone
-- **Low overhead**: No sales team, no fancy office — just engineering capability delivered directly to you
+- **Engineering-first:** We design the structure, write the firmware, and assemble the prototype ourselves
+- **Local supply chain:** Sheet metal, springs, motors, PCBs — all sourced within Changsha/Ningxiang industrial zone
+- **Low overhead:** No sales team, no fancy office — just engineering capability delivered directly to you
 
 ## Location
 
 Changsha, Hunan Province, China  
 1-hour drive to Ningxiang smart manufacturing park (home to major vending machine brands)
-
----
 
 **[Work With Us →](/contact/)**
