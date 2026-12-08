@@ -22,3 +22,6 @@ google_analytics: G-4GFXZ578ZQ  # 填你的GA4 ID
 
 # 主题
 theme: jekyll-theme-minimal
+
+head_extra: '<link rel="stylesheet" href="/css/style.css">'
+# 或者如果主题支持直接配 css，写：stylesheet: /css/style.css
