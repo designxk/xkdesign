@@ -1,5 +1,5 @@
 /* ==========================================================================
-   SUKEL Vending — Shared Site Scripts
+   Xinke Vending — Shared Site Scripts
    - Mobile navigation toggle
    - Web3Forms inquiry submission (AJAX, no page reload)
    - GA4 event helpers (gtag loaded globally in <head>)
@@ -158,6 +158,6 @@
     });
 
     // Expose helper globally for inline usage if needed
-    window.sukelTrackEvent = trackEvent;
+    window.xinkeTrackEvent = trackEvent;
   });
 })();
