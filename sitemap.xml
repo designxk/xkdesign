@@ -2,56 +2,116 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.designxk.com/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://www.designxk.com/products.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <loc>https://www.designxk.com/products/</loc>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.designxk.com/about.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <loc>https://www.designxk.com/solutions/</loc>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.designxk.com/product-sk-a1.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <loc>https://www.designxk.com/oem-odm/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.designxk.com/about-us/</loc>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.designxk.com/product-sk-b1.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <loc>https://www.designxk.com/blog/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.designxk.com/contact/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.designxk.com/products/sk-a1-compact-snack-vending-machine/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.designxk.com/products/sk-b1-desktop-mini-vending-machine/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.designxk.com/products/sk-c1-large-smart-vending-machine/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.designxk.com/products/sk-d1-wall-mounted-mini-vending-machine/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.designxk.com/products/sk-e1-10-channel-wall-mounted-vending-machine/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.designxk.com/products/sk-f1-customizable-compact-vending-machine/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.designxk.com/solutions/hotels-and-apartments/</loc>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.designxk.com/product-sk-c1.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <loc>https://www.designxk.com/solutions/offices-and-schools/</loc>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.designxk.com/product-sk-d1.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <loc>https://www.designxk.com/solutions/retail-and-blind-box/</loc>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.designxk.com/product-sk-e1.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <loc>https://www.designxk.com/blog/choose-compact-vending-machine/</loc>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.designxk.com/product-sk-f1.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <loc>https://www.designxk.com/blog/payment-options-for-vending-machines/</loc>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.designxk.com/blog/custom-vending-machine-order-checklist/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
 </urlset>
