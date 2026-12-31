@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Xinke Vending — Shared Site Scripts
+   XinKon Vending — Shared Site Scripts
    - Mobile navigation toggle
    - Web3Forms inquiry submission (AJAX, no page reload)
    - GA4 event helpers (gtag loaded globally in <head>)
@@ -157,7 +157,26 @@
       });
     });
 
+    // Track sample CTA clicks and other tagged links
+    document.querySelectorAll("a[data-track='sample_cta_click']").forEach(function (link) {
+      link.addEventListener("click", function () {
+        trackEvent("sample_cta_click", { page: getFormLocation() });
+      });
+    });
+
+    // Show sample policy hint when 1-unit sample is selected
+    var qty = document.getElementById("quantity");
+    var hint = document.getElementById("sample-hint");
+    if (qty && hint) {
+      var toggleHint = function () {
+        var v = qty.value.toLowerCase();
+        hint.hidden = !(v.indexOf("1 unit") !== -1 || v.indexOf("sample") !== -1);
+      };
+      qty.addEventListener("change", toggleHint);
+      toggleHint();
+    }
+
     // Expose helper globally for inline usage if needed
-    window.xinkeTrackEvent = trackEvent;
+    window.xinkonTrackEvent = trackEvent;
   });
 })();
