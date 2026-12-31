@@ -106,7 +106,7 @@
           })
           .then(function (data) {
             if (data && data.success) {
-              showMessage("success", "Thank you! Your inquiry has been sent. We will review it and get back to you.");
+              showMessage("success", "Thank you! Your inquiry has been sent. We will reply within 24 hours.");
               form.reset();
               trackEvent("inquiry_submit_success", { form_location: getFormLocation() });
             } else {
