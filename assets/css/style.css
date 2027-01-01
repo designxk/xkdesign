@@ -136,6 +136,7 @@ p { margin: 0 0 1em; }
   background: var(--accent);
 }
 
+.section-head h1,
 .section-head h2 {
   font-size: 2.1rem;
   margin-bottom: 14px;
@@ -1392,7 +1393,7 @@ textarea.form-control { min-height: 118px; resize: vertical; }
 
 @media (max-width: 560px) {
   .section { padding: 60px 0; }
-  .section-head h2, .intro-text h2, .split-text h2 { font-size: 1.65rem; }
+  .section-head h1, .section-head h2, .intro-text h2, .split-text h2 { font-size: 1.65rem; }
   h1 { font-size: 2rem; }
 
   .brand-text span { display: none; }
